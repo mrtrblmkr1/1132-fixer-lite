@@ -15,7 +15,7 @@ concurrency:
 jobs:
   publish:
     name: Sign, notarize, and publish universal DMG
-    if: github.repository == 'SeanPVera/1132-fixer'
+    if: github.repository == 'mrtrblmkr1/1132-fixer-lite'
     runs-on: macos-15
     timeout-minutes: 90
     # Signing credentials must live in this environment. Restrict deployments to
